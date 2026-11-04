@@ -17,8 +17,8 @@
     "max_asks": 3
   },
   "ads": {
-    "enabled": true,
-    "test_mode": true,
+    "enabled": false,
+    "test_mode": false,
     "show_after_clicks": 3,
     "request": {
       "timeout_ms": 8000,
