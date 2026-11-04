@@ -39,7 +39,7 @@
       "grace_launches": 0
     },
     "banner": {
-      "enabled": true,
+      "enabled": false,
       "refresh_seconds": 60,
       "placements": {
         "shell_bottom": true,
@@ -51,7 +51,7 @@
       ]
     },
     "native_small": {
-      "enabled": true,
+      "enabled": false,
       "refresh_seconds": 0,
       "preload_count": 1,
       "positions": [
@@ -71,7 +71,7 @@
       ]
     },
     "native_medium": {
-      "enabled": true,
+      "enabled": false,
       "refresh_seconds": 0,
       "preload_count": 0,
       "positions": [
@@ -82,7 +82,7 @@
       ]
     },
     "native_large": {
-      "enabled": true,
+      "enabled": false,
       "refresh_seconds": 0,
       "preload_count": 0,
       "positions": [
@@ -93,8 +93,8 @@
       ]
     },
     "interstitial": {
-      "enabled": true,
-      "preload": true,
+      "enabled": false,
+      "preload": false,
       "cooldown_seconds": 30,
       "max_per_session": 5,
       "triggers": {
@@ -121,7 +121,7 @@
       ]
     },
     "reward": {
-      "enabled": true,
+      "enabled": false,
       "preload": true,
       "cooldown_seconds": 60,
       "load_timeout_ms": 6000,
