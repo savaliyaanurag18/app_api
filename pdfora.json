@@ -19,7 +19,7 @@
   "ads": {
     "enabled": true,
     "test_mode": false,
-    "show_after_clicks": 3,
+    "show_after_clicks": 2,
     "request": {
       "timeout_ms": 8000,
       "max_retries": 1,
@@ -94,8 +94,8 @@
     },
     "interstitial": {
       "enabled": true,
-      "preload": false,
-      "cooldown_seconds": 30,
+      "preload": true,
+      "cooldown_seconds": 20,
       "max_per_session": 5,
       "triggers": {
         "bottom_navigation": true,
