@@ -17,7 +17,7 @@
     "max_asks": 3
   },
   "ads": {
-    "enabled": false,
+    "enabled": true,
     "test_mode": false,
     "show_after_clicks": 3,
     "request": {
@@ -39,7 +39,7 @@
       "grace_launches": 0
     },
     "banner": {
-      "enabled": false,
+      "enabled": true,
       "refresh_seconds": 60,
       "placements": {
         "shell_bottom": true,
@@ -47,11 +47,11 @@
         "organize_bottom": true
       },
       "ad_units": [
-        "ca-app-pub-3940256099942544/9214589741"
+        "ca-app-pub-7327933131621198/1517160322"
       ]
     },
     "native_small": {
-      "enabled": false,
+      "enabled": true,
       "refresh_seconds": 0,
       "preload_count": 1,
       "positions": [
@@ -67,33 +67,33 @@
         "save_success"
       ],
       "ad_units": [
-        "ca-app-pub-3940256099942544/2247696110"
+        "ca-app-pub-7327933131621198/9477530490"
       ]
     },
     "native_medium": {
-      "enabled": false,
+      "enabled": true,
       "refresh_seconds": 0,
       "preload_count": 0,
       "positions": [
         "tool_result"
       ],
       "ad_units": [
-        "ca-app-pub-3940256099942544/2247696110"
+        "ca-app-pub-7327933131621198/9477530490"
       ]
     },
     "native_large": {
-      "enabled": false,
+      "enabled": true,
       "refresh_seconds": 0,
       "preload_count": 0,
       "positions": [
         "onboarding"
       ],
       "ad_units": [
-        "ca-app-pub-3940256099942544/2247696110"
+        "ca-app-pub-7327933131621198/9477530490"
       ]
     },
     "interstitial": {
-      "enabled": false,
+      "enabled": true,
       "preload": false,
       "cooldown_seconds": 30,
       "max_per_session": 5,
@@ -117,7 +117,7 @@
         "editor"
       ],
       "ad_units": [
-        "ca-app-pub-3940256099942544/1033173712"
+        "ca-app-pub-7327933131621198/8465712054"
       ]
     },
     "reward": {
@@ -185,7 +185,7 @@
       "cooldown_seconds": 240,
       "max_cache_hours": 4,
       "ad_units": [
-        "ca-app-pub-3940256099942544/9257395921"
+        "ca-app-pub-7327933131621198/5647977027"
       ]
     }
   }
