@@ -95,7 +95,7 @@
     "interstitial": {
       "enabled": true,
       "preload": true,
-      "cooldown_seconds": 20,
+      "cooldown_seconds": 30,
       "max_per_session": 5,
       "triggers": {
         "bottom_navigation": true,
