@@ -3,8 +3,8 @@
   "config_url": "https://raw.githubusercontent.com/savaliyaanurag18/app_api/main/pdfora.json",
   "update": {
     "enabled": true,
-    "latest_version_code": 1,
-    "min_version_code": 1,
+    "latest_version_code": 2,
+    "min_version_code": 2,
     "title": "Update available",
     "message": "A new version of Pdfora is ready with improvements and fixes.",
     "force_title": "Update required",
