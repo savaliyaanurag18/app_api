@@ -17,7 +17,7 @@
     "max_asks": 3
   },
   "ads": {
-    "enabled": true,
+    "enabled": false,
     "test_mode": false,
     "show_after_clicks": 2,
     "request": {
@@ -34,7 +34,6 @@
     },
     "global": {
       "min_seconds_between_fullscreen": 30,
-      "max_fullscreen_per_session": 6,
       "first_fullscreen_after_seconds": 0,
       "grace_launches": 0
     },
@@ -42,7 +41,7 @@
       "enabled": true,
       "refresh_seconds": 60,
       "placements": {
-        "shell_bottom": true,
+        "shell_bottom": false,
         "reader_bottom": true,
         "organize_bottom": true
       },
@@ -53,7 +52,7 @@
     "native_small": {
       "enabled": true,
       "refresh_seconds": 0,
-      "preload_count": 1,
+      "preload_count": 0,
       "positions": [
         "home_feed",
         "files_feed",
@@ -94,11 +93,11 @@
     },
     "interstitial": {
       "enabled": true,
+      "show_after_onboarding": true,
       "preload": true,
       "cooldown_seconds": 30,
-      "max_per_session": 5,
       "triggers": {
-        "bottom_navigation": true,
+        "bottom_navigation": false,
         "navigation": true,
         "drawer": false,
         "screen_open": false,
