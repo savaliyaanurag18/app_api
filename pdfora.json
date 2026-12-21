@@ -4,11 +4,11 @@
   "update": {
     "enabled": true,
     "latest_version_code": 2,
-    "min_version_code": 1,
-    "title": "Update available",
-    "message": "A new version of Pdfora is ready with improvements and fixes.",
-    "force_title": "Update required",
-    "force_message": "This version is no longer supported. Update Pdfora to keep using it.",
+    "min_version_code": 2,
+    "title": "Important Update Required",
+    "message": "We've fixed major bugs and improved app performance and stability. Please update to the latest version to continue enjoying a smoother and more reliable experience.",
+    "force_title": "Important Update Required",
+    "force_message": "We've fixed major bugs and improved app performance and stability. Please update to the latest version to continue enjoying a smoother and more reliable experience.",
     "remind_after_hours": 24
   },
   "rating": {
