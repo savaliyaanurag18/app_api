@@ -1,0 +1,65 @@
+{
+  "enabled": true,
+  "interstitial": {
+    "enabled": true,
+    "android_ad_unit_id": "ca-app-pub-3940256099942544/1033173712",
+    "click_frequency": 3,
+    "count_back": true
+  },
+  "app_open": {
+    "enabled": true,
+    "android_ad_unit_id": "ca-app-pub-3940256099942544/9257395921",
+    "screens": {
+      "splash": true
+    }
+  },
+  "native_small": {
+    "enabled": true,
+    "android_ad_unit_id": "ca-app-pub-3940256099942544/2247696110",
+    "screens": {
+      "permission_sms": true,
+      "permission_notifications": true,
+      "permission_lock": true,
+      "welcome_back": true,
+      "passbook": true,
+      "banks": true,
+      "settings": true,
+      "balance_check": true,
+      "atm_near_me": true,
+      "customer_care": true,
+      "currency": true,
+      "bank_codes": true,
+      "holidays": true,
+      "faq": true,
+      "expenses": true,
+      "budget": true,
+      "goals": true,
+      "loans": true,
+      "reminders": true,
+      "notes": true,
+      "search": true
+    }
+  },
+  "native": {
+    "enabled": true,
+    "android_ad_unit_id": "ca-app-pub-3940256099942544/2247696110",
+    "screens": {
+      "country": true,
+      "language": true,
+      "onboarding_one": true,
+      "onboarding_two": true,
+      "onboarding_three": true,
+      "onboarding_four": true,
+      "onboarding_five": true,
+      "permission_name": true,
+      "home": true,
+      "home_my_money": true,
+      "tools": true,
+      "bank_detail": true,
+      "calculator": true,
+      "guides": true,
+      "guide_detail": true,
+      "privacy": false
+    }
+  }
+}
